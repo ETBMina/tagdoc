@@ -9,3 +9,4 @@ build/
 backup/
 devtools_options.yaml
 windows/dlls/
+sampleJson.json

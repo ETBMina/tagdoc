@@ -1,0 +1,197 @@
+{
+    "defaultQuality": "WEB-DL",
+    "sources": [
+        {
+            "displayName": "Netflix",
+            "searchKeys": [
+                "Netflix",
+                ".NF."
+            ]
+        },
+        {
+            "displayName": "Amazon",
+            "searchKeys": [
+                "Amazon",
+                "AMZN"
+            ]
+        },
+        {
+            "displayName": "OSN",
+            "searchKeys": [
+                "OSN"
+            ]
+        },
+        {
+            "displayName": "Watch iT",
+            "searchKeys": [
+                "Watch iT"
+            ]
+        },
+        {
+            "displayName": "Shahid",
+            "searchKeys": [
+                "Shahid"
+            ]
+        },
+        {
+            "displayName": "Yango Play",
+            "searchKeys": [
+                "Yango"
+            ]
+        },
+        {
+            "displayName": "Starz Play",
+            "searchKeys": [
+                "Starz Play",
+                ".Starz."
+            ]
+        },
+        {
+            "displayName": "TOD",
+            "searchKeys": [
+                "TOD"
+            ]
+        },
+        {
+            "displayName": "TWIST",
+            "searchKeys": [
+                "TWIST"
+            ]
+        },
+        {
+            "displayName": "Rotana",
+            "searchKeys": [
+                "Rotana"
+            ]
+        },
+        {
+            "displayName": "Wide",
+            "searchKeys": [
+                "Wide"
+            ]
+        },
+        {
+            "displayName": "Shofha",
+            "searchKeys": [
+                "Shofha"
+            ]
+        },
+        {
+            "displayName": "Viu",
+            "searchKeys": [
+                "Viu"
+            ]
+        },
+        {
+            "displayName": "DSNP",
+            "searchKeys": [
+                "DSNP"
+            ]
+        },
+        {
+            "displayName": "STC",
+            "searchKeys": [
+                "STC"
+            ]
+        },
+        {
+            "displayName": "Weyyak",
+            "searchKeys": [
+                "Weyyak"
+            ]
+        },
+        {
+            "displayName": "iFlix",
+            "searchKeys": [
+                "iFlix"
+            ]
+        },
+        {
+            "displayName": "Jawwy TV",
+            "searchKeys": [
+                "Jawwy TV"
+            ]
+        },
+        {
+            "displayName": "ADtv",
+            "searchKeys": [
+                "ADtv"
+            ]
+        },
+        {
+            "displayName": "Awaan",
+            "searchKeys": [
+                "Awaan"
+            ]
+        },
+        {
+            "displayName": "YouTube",
+            "searchKeys": [
+                "YouTube"
+            ]
+        },
+        {
+            "displayName": "Etisalat",
+            "searchKeys": [
+                "Etisalat"
+            ]
+        },
+        {
+            "displayName": "Eros Now",
+            "searchKeys": [
+                "Eros Now"
+            ]
+        },
+        {
+            "displayName": "Iciflix",
+            "searchKeys": [
+                "Iciflix"
+            ]
+        }
+    ],
+    "quality": [
+        {
+            "displayName": "WEB-DL",
+            "searchKeys": [
+                "WEB-DL"
+            ]
+        },
+        {
+            "displayName": "BluRay",
+            "searchKeys": [
+                "BluRay"
+            ]
+        },
+        {
+            "displayName": "HDTV",
+            "searchKeys": [
+                "HDTV"
+            ]
+        },
+        {
+            "displayName": "HDRip",
+            "searchKeys": [
+                "HDRip"
+            ]
+        },
+        {
+            "displayName": "DVDRip",
+            "searchKeys": [
+                "DVDRip"
+            ]
+        },
+        {
+            "displayName": "TVRip",
+            "searchKeys": [
+                "TVRip"
+            ]
+        }
+    ],
+    "resolutions": [
+        "2160p",
+        "1080p",
+        "720p",
+        "480p"
+    ],
+    "renameFormat": "{title} ({year}) [{resolution}] [{quality}] [{source}]"
+}

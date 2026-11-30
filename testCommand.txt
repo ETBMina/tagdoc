@@ -1,0 +1,1 @@
+$env:Path += ";D:\Engineering\Projects\Flutter\tagdoc\windows\dlls"; fvm flutter test test/features/movies_renamer/data/data_layer_integration_test.dart > test_output.log 2>&1

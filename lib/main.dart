@@ -32,7 +32,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return FluentApp(
-      title: 'Windows App',
+      title: 'TagDoc',
       theme: FluentThemeData(
         brightness: Brightness.dark,
         scaffoldBackgroundColor: TagDocColors.surface,
@@ -74,7 +74,7 @@ class MyApp extends StatelessWidget {
         GlobalCupertinoLocalizations.delegate,
       ],
       supportedLocales: AppLocalizations.supportedLocales,
-      home: const MyHomePage(title: 'Windows App'),
+      home: const MyHomePage(title: 'TagDoc'),
     );
   }
 }
@@ -114,6 +114,34 @@ class _MyHomePageState extends State<MyHomePage> {
         }
 
         return NavigationView(
+          titleBar: ColoredBox(
+            color: TagDocColors.surfaceContainerLowest,
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+              child: Row(
+                children: [
+                  Image.asset(
+                    'assets/branding/app-logo.png',
+                    width: 44,
+                    height: 44,
+                    fit: BoxFit.contain,
+                    filterQuality: FilterQuality.high,
+                    semanticLabel: 'TagDoc logo',
+                  ),
+                  const SizedBox(width: 8),
+                  Text(
+                    widget.title,
+                    style: const TextStyle(
+                      color: TagDocColors.onSurface,
+                      fontSize: 18,
+                      fontWeight: FontWeight.w600,
+                      fontFamily: 'Manrope',
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
           pane: NavigationPane(
             selected: topIndex,
             onChanged: (index) => setState(() => topIndex = index),
